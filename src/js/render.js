@@ -129,7 +129,7 @@ export function renderIndexMain() {
         <div class="exp-item__year">${item.year}</div>
         <div class="exp-item__body">
           <h3>${item.role}</h3>
-          <p class="exp-item__org">${item.organisation}</p>
+          ${item.organisation ? `<p class="exp-item__org">${item.organisation}</p>` : ""}
           ${meta ? `<p class="exp-item__meta">${meta}</p>` : ""}
           <ul>${bullets}</ul>
           <div class="exp-item__tags">${tags}${website}</div>

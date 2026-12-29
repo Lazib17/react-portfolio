@@ -183,8 +183,8 @@ export const content = {
       {
         type: "work",
         year: "2025",
-        role: "Founder",
-        organisation: "Bsc Rovierr",
+        role: "Bsc Rovierr",
+        organisation: "",
         startDate: "Jan, 2025",
         endDate: "Present",
         location: "",
@@ -193,7 +193,7 @@ export const content = {
           "We provide Consultancy and step by step application guide",
           "A fast and student friendly place for solving study abroad problems",
         ],
-        tags: ["Founder", "Consulting"],
+        tags: ["Consulting"],
         website: "https://unihelp.rovierr.com/",
       },
       {
